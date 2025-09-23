@@ -40,7 +40,7 @@ export default function index() {
         </View> */}
 
         {/* Button */}
-        <Link href="/user" className="w-full ">
+        <Link href="/login" className="w-full ">
           <View className="px-4 py-3 w-full flex-1 justify-start">
             <TouchableOpacity className="flex-1 h-12 rounded-xl bg-[#ff0000] items-center py-3 justify-center">
               <Text className="text-white text-base font-bold tracking-[0.015em]">
